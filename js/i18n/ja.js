@@ -1,5 +1,5 @@
 /* Wolver-Fik Suite — Japanese (ja) UI strings.
- * Todas las claves están alineadas con js/i18n/en.js (116 claves).
+ * Todas las claves están alineadas con js/i18n/en.js (127 claves).
  */
 (function (global) {
   'use strict';
@@ -18,7 +18,7 @@
     "header.language": "言語",
     "hero.eyebrow": "コントロールセンター",
     "hero.title": "すべてのアプリを、ひとつのエコシステムに。",
-    "hero.lead": "オフラインファーストでプライベートな6つのアプリ。アカウントもサーバーも不要。データはいつでもあなたと一緒です。",
+    "hero.lead": "オフラインファーストでプライベートな7つのアプリ。アカウントもサーバーも不要。データはいつでもあなたと一緒です。",
     "hero.explore": "アプリを見る",
     "hero.github": "GitHub プロフィール",
     "pillars.label": "スイートの特徴",
@@ -32,7 +32,7 @@
     "pillars.portability.text": "必要なときにデータを書き出し・読み込みできます。",
     "catalog.eyebrow": "カタログ",
     "catalog.title": "次のツールを選ぶ",
-    "catalog.subtitle": "日常のために作られた6つのアプリ。開いてインストールするだけですぐ使えます。",
+    "catalog.subtitle": "日常のために作られた7つのアプリ。開いてインストールするだけですぐ使えます。",
     "catalog.searchLabel": "アプリを検索",
     "catalog.searchPlaceholder": "名前・機能・カテゴリで検索…",
     "catalog.clear": "検索をクリア",
@@ -111,6 +111,11 @@
     "apps.gamevault.tag8": "価格とDLC",
     "apps.sleeptrack.tag8": "エネルギー・カフェイン・画面時間",
     "apps.studyflow.tag8": "問題バンク",
+    "apps.habitforge.desc": "100%オフラインファーストの習慣トラッカー。鍛え上げた連続記録、保護シールド、ガイド付きルーチン、摩擦分析、ローカル相関を活用できます。",
+    "apps.habitforge.tag1": "PWA",
+    "apps.habitforge.tag2": "Offline-First",
+    "apps.habitforge.tag3": "IndexedDB",
+    "apps.habitforge.tag4": "8言語",
     "status.active": "有効",
     "card.independent": "独立したPWA · ポータルなしで動作",
     "card.inUse": "このデバイスで使用中",

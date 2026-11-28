@@ -1,5 +1,5 @@
 /* Wolver-Fik Suite — French (fr) UI strings.
- * Todas las claves están alineadas con js/i18n/en.js (116 claves).
+ * Todas las claves están alineadas con js/i18n/en.js (127 claves).
  */
 (function (global) {
   'use strict';
@@ -18,7 +18,7 @@
     "header.language": "Langue",
     "hero.eyebrow": "LE CENTRE DE COMMANDE",
     "hero.title": "Vos applications, un seul écosystème.",
-    "hero.lead": "Six applications offline-first, privées et portables. Sans compte, sans serveur : vos données voyagent avec vous.",
+    "hero.lead": "Sept applications offline-first, privées et portables. Sans compte, sans serveur : vos données voyagent avec vous.",
     "hero.explore": "Explorer les applications",
     "hero.github": "Profil GitHub",
     "pillars.label": "Piliers de la suite",
@@ -32,7 +32,7 @@
     "pillars.portability.text": "Exportez et importez vos données quand vous le souhaitez.",
     "catalog.eyebrow": "LE CATALOGUE",
     "catalog.title": "Choisissez votre prochain outil",
-    "catalog.subtitle": "Six applications pensées pour la vie réelle. Ouvrez-en une, installez-la et commencez tout de suite.",
+    "catalog.subtitle": "Sept applications pensées pour la vie réelle. Ouvrez-en une, installez-la et commencez tout de suite.",
     "catalog.searchLabel": "Rechercher des applications",
     "catalog.searchPlaceholder": "Rechercher par nom, fonction ou catégorie…",
     "catalog.clear": "Effacer la recherche",
@@ -111,6 +111,11 @@
     "apps.gamevault.tag8": "Prix et DLC",
     "apps.sleeptrack.tag8": "Énergie, caféine et écrans",
     "apps.studyflow.tag8": "Banque de questions",
+    "apps.habitforge.desc": "Suivi d’habitudes 100 % offline-first avec séries consécutives forgées, boucliers de protection, routines guidées, analyse des frictions et corrélations locales.",
+    "apps.habitforge.tag1": "PWA",
+    "apps.habitforge.tag2": "Offline-First",
+    "apps.habitforge.tag3": "IndexedDB",
+    "apps.habitforge.tag4": "8 langues",
     "status.active": "Active",
     "card.independent": "PWA autonome · fonctionne sans le portail",
     "card.inUse": "Utilisée sur cet appareil",

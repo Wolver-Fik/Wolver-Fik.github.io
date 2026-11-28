@@ -1,5 +1,5 @@
 /* Wolver-Fik Suite — Russian (ru) UI strings.
- * Todas las claves están alineadas con js/i18n/en.js (116 claves).
+ * Todas las claves están alineadas con js/i18n/en.js (127 claves).
  */
 (function (global) {
   'use strict';
@@ -18,7 +18,7 @@
     "header.language": "Язык",
     "hero.eyebrow": "ЦЕНТР УПРАВЛЕНИЯ",
     "hero.title": "Ваши приложения — одна экосистема.",
-    "hero.lead": "Шесть приложений с офлайн-приоритетом: приватные и портативные. Без аккаунтов и серверов — ваши данные всегда с вами.",
+    "hero.lead": "Семь приложений с офлайн-приоритетом: приватные и портативные. Без аккаунтов и серверов — ваши данные всегда с вами.",
     "hero.explore": "Открыть каталог",
     "hero.github": "Профиль на GitHub",
     "pillars.label": "Принципы экосистемы",
@@ -32,7 +32,7 @@
     "pillars.portability.text": "Экспортируйте и импортируйте данные в любое время.",
     "catalog.eyebrow": "КАТАЛОГ",
     "catalog.title": "Выберите следующий инструмент",
-    "catalog.subtitle": "Шесть приложений для реальной жизни. Откройте, установите и начинайте пользоваться.",
+    "catalog.subtitle": "Семь приложений для реальной жизни. Откройте, установите и начинайте пользоваться.",
     "catalog.searchLabel": "Поиск приложений",
     "catalog.searchPlaceholder": "Поиск по названию, функции или категории…",
     "catalog.clear": "Очистить поиск",
@@ -111,6 +111,11 @@
     "apps.gamevault.tag8": "Цены и DLC",
     "apps.sleeptrack.tag8": "Энергия, кофеин и экраны",
     "apps.studyflow.tag8": "Банк вопросов",
+    "apps.habitforge.desc": "Трекер привычек со 100% офлайн-приоритетом: закалённые последовательные серии, защитные щиты, управляемые рутины, анализ трения и локальные корреляции.",
+    "apps.habitforge.tag1": "PWA",
+    "apps.habitforge.tag2": "Offline-First",
+    "apps.habitforge.tag3": "IndexedDB",
+    "apps.habitforge.tag4": "8 языков",
     "status.active": "Активно",
     "card.independent": "Независимое PWA · работает без портала",
     "card.inUse": "Используется на этом устройстве",

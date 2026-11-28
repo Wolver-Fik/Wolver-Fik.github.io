@@ -1,5 +1,5 @@
 /* Wolver-Fik Suite — Spanish (es) UI strings.
- * Todas las claves están alineadas con js/i18n/en.js (116 claves).
+ * Todas las claves están alineadas con js/i18n/en.js (127 claves).
  */
 (function (global) {
   'use strict';
@@ -18,7 +18,7 @@
     "header.language": "Idioma",
     "hero.eyebrow": "EL CENTRO DE MANDO",
     "hero.title": "Tus apps, un solo ecosistema.",
-    "hero.lead": "Seis aplicaciones offline-first, privadas y portátiles. Sin cuentas, sin servidores: tus datos viajan contigo.",
+    "hero.lead": "Siete aplicaciones offline-first, privadas y portátiles. Sin cuentas, sin servidores: tus datos viajan contigo.",
     "hero.explore": "Explorar aplicaciones",
     "hero.github": "Perfil en GitHub",
     "pillars.label": "Pilares de la suite",
@@ -32,7 +32,7 @@
     "pillars.portability.text": "Exporta e importa tu información cuando quieras.",
     "catalog.eyebrow": "EL CATÁLOGO",
     "catalog.title": "Elige tu próxima herramienta",
-    "catalog.subtitle": "Seis aplicaciones pensadas para la vida real. Abre una, instálala y empieza a usarla al instante.",
+    "catalog.subtitle": "Siete aplicaciones pensadas para la vida real. Abre una, instálala y empieza a usarla al instante.",
     "catalog.searchLabel": "Buscar aplicaciones",
     "catalog.searchPlaceholder": "Buscar por nombre, función o categoría…",
     "catalog.clear": "Limpiar búsqueda",
@@ -111,6 +111,11 @@
     "apps.gamevault.tag8": "Precios y DLC",
     "apps.sleeptrack.tag8": "Energía, cafeína y pantallas",
     "apps.studyflow.tag8": "Banco de preguntas",
+    "apps.habitforge.desc": "Rastreador de hábitos 100% offline-first con rachas consecutivas forjadas, escudos de protección, rutinas guiadas, análisis de fricción y correlaciones locales.",
+    "apps.habitforge.tag1": "PWA",
+    "apps.habitforge.tag2": "Offline-First",
+    "apps.habitforge.tag3": "IndexedDB",
+    "apps.habitforge.tag4": "8 idiomas",
     "status.active": "Activa",
     "card.independent": "PWA independiente · funciona sin el portal",
     "card.inUse": "En uso en este dispositivo",

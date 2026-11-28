@@ -47,6 +47,12 @@
       '<path d="M32 20.5c-4-3-9.2-4-15-3v25c5.8-1 11 0 15 3 4-3 9.2-4 15-3v-25c-5.8-1-11 0-15 3Z" fill="none" stroke="#2DD4BF" stroke-width="3" stroke-linejoin="round"/>' +
       '<path d="M32 20.5v25" stroke="#2DD4BF" stroke-width="2.6"/>' +
       '<path d="M21 26h6M21 32h5M37 26h6M37 32h5" stroke="#99F6E4" stroke-width="2.2" stroke-linecap="round"/>'
+    ),
+    habitforge: mark(
+      '<rect x="4" y="4" width="56" height="56" rx="16" fill="#D97706" fill-opacity=".12" stroke="#D97706" stroke-opacity=".38"/>' +
+      '<path d="M32 12.5c1.8 5.3 7.5 8.2 7.5 15.2a7.5 7.5 0 0 1-15 0c0-2.8 1.3-5 3.2-6.8.3 3.8 2 5.2 3 5.2 2.1 0 3-3.4 1.3-13.4Z" fill="#D97706" fill-opacity=".3" stroke="#F59E0B" stroke-width="2.8" stroke-linejoin="round"/>' +
+      '<path d="M21 40h22l-3 6H24l-3-6Z" fill="#B45309" fill-opacity=".38" stroke="#D97706" stroke-width="2.8" stroke-linejoin="round"/>' +
+      '<path d="M17 49.5h30M25 46v6.5M39 46v6.5" fill="none" stroke="#D97706" stroke-width="2.8" stroke-linecap="round"/>'
     )
   };
 
@@ -139,6 +145,20 @@
       tags: ['apps.studyflow.tag1', 'apps.studyflow.tag2', 'apps.studyflow.tag3', 'apps.studyflow.tag4', 'apps.studyflow.tag5', 'apps.studyflow.tag6', 'apps.studyflow.tag7', 'apps.studyflow.tag8'],
       url: 'https://wolver-fik.github.io/StudyFlow/',
       source: 'https://github.com/Wolver-Fik/StudyFlow'
+    },
+    {
+      id: 'habitforge',
+      name: 'HabitForge',
+      category: 'productivity',
+      version: 'v1.5',
+      status: 'active',
+      storageKeys: ['habitforge-v1'],
+      cachePrefixes: ['habitforge-v'],
+      accent: '#D97706',
+      icon: ICONS.habitforge,
+      tags: ['apps.habitforge.tag1', 'apps.habitforge.tag2', 'apps.habitforge.tag3', 'apps.habitforge.tag4'],
+      url: 'https://wolver-fik.github.io/HabitForge/',
+      source: 'https://github.com/Wolver-Fik/HabitForge'
     }
   ];
 })(window);

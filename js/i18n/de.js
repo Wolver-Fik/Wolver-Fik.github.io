@@ -1,5 +1,5 @@
 /* Wolver-Fik Suite — German (de) UI strings.
- * Todas las claves están alineadas con js/i18n/en.js (116 claves).
+ * Todas las claves están alineadas con js/i18n/en.js (127 claves).
  */
 (function (global) {
   'use strict';
@@ -18,7 +18,7 @@
     "header.language": "Sprache",
     "hero.eyebrow": "DAS KOMMANDOZENTRUM",
     "hero.title": "Deine Apps, ein Ökosystem.",
-    "hero.lead": "Sechs Offline-First-Apps, privat und portabel. Keine Konten, keine Server: Deine Daten reisen mit dir.",
+    "hero.lead": "Sieben Offline-First-Apps, privat und portabel. Keine Konten, keine Server: Deine Daten reisen mit dir.",
     "hero.explore": "Apps entdecken",
     "hero.github": "GitHub-Profil",
     "pillars.label": "Säulen der Suite",
@@ -32,7 +32,7 @@
     "pillars.portability.text": "Exportiere und importiere deine Daten, wann immer du willst.",
     "catalog.eyebrow": "DER KATALOG",
     "catalog.title": "Wähle dein nächstes Werkzeug",
-    "catalog.subtitle": "Sechs Apps für den echten Alltag. Öffne eine, installiere sie und leg direkt los.",
+    "catalog.subtitle": "Sieben Apps für den echten Alltag. Öffne eine, installiere sie und leg direkt los.",
     "catalog.searchLabel": "Apps suchen",
     "catalog.searchPlaceholder": "Nach Name, Funktion oder Kategorie suchen…",
     "catalog.clear": "Suche löschen",
@@ -111,6 +111,11 @@
     "apps.gamevault.tag8": "Preise & DLCs",
     "apps.sleeptrack.tag8": "Energie, Koffein & Bildschirme",
     "apps.studyflow.tag8": "Fragenbank",
+    "apps.habitforge.desc": "Gewohnheits-Tracker zu 100 % offline-first mit geschmiedeten Serien, Schutzschilden, geführten Routinen, Reibungsanalyse und lokalen Korrelationen.",
+    "apps.habitforge.tag1": "PWA",
+    "apps.habitforge.tag2": "Offline-First",
+    "apps.habitforge.tag3": "IndexedDB",
+    "apps.habitforge.tag4": "8 Sprachen",
     "status.active": "Aktiv",
     "card.independent": "Unabhängige PWA · funktioniert ohne das Portal",
     "card.inUse": "Auf diesem Gerät verwendet",

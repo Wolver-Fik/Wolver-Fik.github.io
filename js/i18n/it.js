@@ -1,5 +1,5 @@
 /* Wolver-Fik Suite — Italian (it) UI strings.
- * Todas las claves están alineadas con js/i18n/en.js (116 claves).
+ * Todas las claves están alineadas con js/i18n/en.js (127 claves).
  */
 (function (global) {
   'use strict';
@@ -18,7 +18,7 @@
     "header.language": "Lingua",
     "hero.eyebrow": "IL CENTRO DI COMANDO",
     "hero.title": "Le tue app, un solo ecosistema.",
-    "hero.lead": "Sei app offline-first, private e portatili. Nessun account, nessun server: i tuoi dati viaggiano con te.",
+    "hero.lead": "Sette app offline-first, private e portatili. Nessun account, nessun server: i tuoi dati viaggiano con te.",
     "hero.explore": "Esplora le app",
     "hero.github": "Profilo GitHub",
     "pillars.label": "Pilastri della suite",
@@ -32,7 +32,7 @@
     "pillars.portability.text": "Esporta e importa i tuoi dati quando vuoi.",
     "catalog.eyebrow": "IL CATALOGO",
     "catalog.title": "Scegli il tuo prossimo strumento",
-    "catalog.subtitle": "Sei app pensate per la vita reale. Aprine una, installala e inizia subito.",
+    "catalog.subtitle": "Sette app pensate per la vita reale. Aprine una, installala e inizia subito.",
     "catalog.searchLabel": "Cerca app",
     "catalog.searchPlaceholder": "Cerca per nome, funzione o categoria…",
     "catalog.clear": "Cancella ricerca",
@@ -111,6 +111,11 @@
     "apps.gamevault.tag8": "Prezzi e DLC",
     "apps.sleeptrack.tag8": "Energia, caffeina e schermi",
     "apps.studyflow.tag8": "Banca delle domande",
+    "apps.habitforge.desc": "Tracker di abitudini 100% offline-first con serie consecutive temprate, scudi protettivi, routine guidate, analisi delle frizioni e correlazioni locali.",
+    "apps.habitforge.tag1": "PWA",
+    "apps.habitforge.tag2": "Offline-First",
+    "apps.habitforge.tag3": "IndexedDB",
+    "apps.habitforge.tag4": "8 lingue",
     "status.active": "Attiva",
     "card.independent": "PWA indipendente · funziona senza il portale",
     "card.inUse": "In uso su questo dispositivo",

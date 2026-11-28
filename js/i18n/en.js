@@ -1,5 +1,5 @@
 /* Wolver-Fik Suite — English (en) UI strings.
- * Todas las claves están alineadas con js/i18n/en.js (116 claves).
+ * Todas las claves están alineadas con js/i18n/en.js (127 claves).
  */
 (function (global) {
   'use strict';
@@ -18,7 +18,7 @@
     "header.language": "Language",
     "hero.eyebrow": "THE COMMAND CENTER",
     "hero.title": "Your apps, one ecosystem.",
-    "hero.lead": "Six offline-first, private and portable apps. No accounts, no servers: your data travels with you.",
+    "hero.lead": "Seven offline-first, private and portable apps. No accounts, no servers: your data travels with you.",
     "hero.explore": "Explore apps",
     "hero.github": "GitHub profile",
     "pillars.label": "Suite pillars",
@@ -32,7 +32,7 @@
     "pillars.portability.text": "Export and import your data whenever you want.",
     "catalog.eyebrow": "THE CATALOG",
     "catalog.title": "Choose your next tool",
-    "catalog.subtitle": "Six apps built for real life. Open one, install it, and start right away.",
+    "catalog.subtitle": "Seven apps built for real life. Open one, install it, and start right away.",
     "catalog.searchLabel": "Search apps",
     "catalog.searchPlaceholder": "Search by name, feature or category…",
     "catalog.clear": "Clear search",
@@ -111,6 +111,11 @@
     "apps.gamevault.tag8": "Prices & DLCs",
     "apps.sleeptrack.tag8": "Energy, caffeine & screens",
     "apps.studyflow.tag8": "Question bank",
+    "apps.habitforge.desc": "A 100% offline-first habit tracker with forged consecutive streaks, protection shields, guided routines, friction analysis and local correlations.",
+    "apps.habitforge.tag1": "PWA",
+    "apps.habitforge.tag2": "Offline-First",
+    "apps.habitforge.tag3": "IndexedDB",
+    "apps.habitforge.tag4": "8 Languages",
     "status.active": "Active",
     "card.independent": "Independent PWA · works without the portal",
     "card.inUse": "In use on this device",
