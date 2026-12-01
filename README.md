@@ -42,7 +42,7 @@ The official hub for the Wolver-Fik Progressive Web Apps: a dark editorial comma
 | HabitForge | Productivity & Study | [wolver-fik.github.io/HabitForge](https://wolver-fik.github.io/HabitForge/) |
 | TaskCore | Productivity & Study | [wolver-fik.github.io/TaskCore](https://wolver-fik.github.io/TaskCore/) |
 
-TaskCore source code: [Wolver-Fik/TaskCore](https://github.com/Wolver-Fik/TaskCore) · HabitForge source code: [Wolver-Fik/HabitForge](https://github.com/Wolver-Fik/HabitForge). Every app is displayed as `v1.5` in the portal while keeping its own service-worker version.
+Every app is displayed as `v1.5` in the portal while keeping its own service-worker version.
 
 ## Structure
 
