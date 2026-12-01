@@ -1,5 +1,5 @@
 /* Wolver-Fik Suite — Russian (ru) UI strings.
- * Todas las claves están alineadas con js/i18n/en.js (137 claves).
+ * Todas las claves están alineadas con js/i18n/en.js (142 claves).
  */
 (function (global) {
   'use strict';
@@ -116,6 +116,11 @@
     "apps.habitforge.tag2": "Offline-First",
     "apps.habitforge.tag3": "IndexedDB",
     "apps.habitforge.tag4": "8 языков",
+    "apps.habitforge.tag5": "Серии и Кузница",
+    "apps.habitforge.tag6": "Щиты серий",
+    "apps.habitforge.tag7": "Управляемые рутины",
+    "apps.habitforge.tag8": "Анализ трения",
+    "apps.habitforge.tag9": "Корреляции",
     "apps.taskcore.desc": "Комплексный менеджер проектов и задач со 100% офлайн-приоритетом: доски Kanban, матрица Эйзенхауэра, интерактивная диаграмма Ганта, режим фокуса Pomodoro, повторяющиеся задачи и локальная аналитика.",
     "apps.taskcore.tag1": "PWA",
     "apps.taskcore.tag2": "Offline-First",

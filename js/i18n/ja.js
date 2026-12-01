@@ -1,5 +1,5 @@
 /* Wolver-Fik Suite — Japanese (ja) UI strings.
- * Todas las claves están alineadas con js/i18n/en.js (137 claves).
+ * Todas las claves están alineadas con js/i18n/en.js (142 claves).
  */
 (function (global) {
   'use strict';
@@ -116,6 +116,11 @@
     "apps.habitforge.tag2": "Offline-First",
     "apps.habitforge.tag3": "IndexedDB",
     "apps.habitforge.tag4": "8言語",
+    "apps.habitforge.tag5": "連続記録と鍛造",
+    "apps.habitforge.tag6": "連続記録シールド",
+    "apps.habitforge.tag7": "ガイド付きルーチン",
+    "apps.habitforge.tag8": "摩擦分析",
+    "apps.habitforge.tag9": "相関",
     "apps.taskcore.desc": "100%オフラインファーストの総合プロジェクト・タスク管理アプリ。カンバンボード、アイゼンハワー・マトリクス、対話型ガントチャート、ポモドーロ集中モード、繰り返しタスク、ローカル分析を備えています。",
     "apps.taskcore.tag1": "PWA",
     "apps.taskcore.tag2": "Offline-First",

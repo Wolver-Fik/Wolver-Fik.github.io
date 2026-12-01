@@ -162,7 +162,7 @@
       cachePrefixes: ['habitforge-v'],
       accent: '#D97706',
       icon: ICONS.habitforge,
-      tags: ['apps.habitforge.tag1', 'apps.habitforge.tag2', 'apps.habitforge.tag3', 'apps.habitforge.tag4'],
+      tags: ['apps.habitforge.tag1', 'apps.habitforge.tag2', 'apps.habitforge.tag3', 'apps.habitforge.tag4', 'apps.habitforge.tag5', 'apps.habitforge.tag6', 'apps.habitforge.tag7', 'apps.habitforge.tag8', 'apps.habitforge.tag9'],
       url: 'https://wolver-fik.github.io/HabitForge/',
       source: 'https://github.com/Wolver-Fik/HabitForge'
     },

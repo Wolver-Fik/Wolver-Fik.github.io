@@ -1,5 +1,5 @@
 /* Wolver-Fik Suite — English (en) UI strings.
- * Todas las claves están alineadas con js/i18n/en.js (137 claves).
+ * Todas las claves están alineadas con js/i18n/en.js (142 claves).
  */
 (function (global) {
   'use strict';
@@ -116,6 +116,11 @@
     "apps.habitforge.tag2": "Offline-First",
     "apps.habitforge.tag3": "IndexedDB",
     "apps.habitforge.tag4": "8 Languages",
+    "apps.habitforge.tag5": "Streaks & Forge",
+    "apps.habitforge.tag6": "Streak Shields",
+    "apps.habitforge.tag7": "Guided Routines",
+    "apps.habitforge.tag8": "Friction Analysis",
+    "apps.habitforge.tag9": "Correlations",
     "apps.taskcore.desc": "Comprehensive 100% offline-first project and task manager with Kanban boards, Eisenhower Matrix, interactive Gantt timeline, Pomodoro focus mode, recurring tasks and local insights.",
     "apps.taskcore.tag1": "PWA",
     "apps.taskcore.tag2": "Offline-First",
