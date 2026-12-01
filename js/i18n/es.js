@@ -1,5 +1,5 @@
 /* Wolver-Fik Suite — Spanish (es) UI strings.
- * Todas las claves están alineadas con js/i18n/en.js (127 claves).
+ * Todas las claves están alineadas con js/i18n/en.js (137 claves).
  */
 (function (global) {
   'use strict';
@@ -18,7 +18,7 @@
     "header.language": "Idioma",
     "hero.eyebrow": "EL CENTRO DE MANDO",
     "hero.title": "Tus apps, un solo ecosistema.",
-    "hero.lead": "Siete aplicaciones offline-first, privadas y portátiles. Sin cuentas, sin servidores: tus datos viajan contigo.",
+    "hero.lead": "Ocho aplicaciones offline-first, privadas y portátiles. Sin cuentas, sin servidores: tus datos viajan contigo.",
     "hero.explore": "Explorar aplicaciones",
     "hero.github": "Perfil en GitHub",
     "pillars.label": "Pilares de la suite",
@@ -32,7 +32,7 @@
     "pillars.portability.text": "Exporta e importa tu información cuando quieras.",
     "catalog.eyebrow": "EL CATÁLOGO",
     "catalog.title": "Elige tu próxima herramienta",
-    "catalog.subtitle": "Siete aplicaciones pensadas para la vida real. Abre una, instálala y empieza a usarla al instante.",
+    "catalog.subtitle": "Ocho aplicaciones pensadas para la vida real. Abre una, instálala y empieza a usarla al instante.",
     "catalog.searchLabel": "Buscar aplicaciones",
     "catalog.searchPlaceholder": "Buscar por nombre, función o categoría…",
     "catalog.clear": "Limpiar búsqueda",
@@ -116,6 +116,16 @@
     "apps.habitforge.tag2": "Offline-First",
     "apps.habitforge.tag3": "IndexedDB",
     "apps.habitforge.tag4": "8 idiomas",
+    "apps.taskcore.desc": "Gestor integral de proyectos y tareas 100% offline-first con tableros Kanban, Matriz de Eisenhower, cronograma Gantt interactivo, modo enfoque Pomodoro, tareas recurrentes e insights locales.",
+    "apps.taskcore.tag1": "PWA",
+    "apps.taskcore.tag2": "Offline-First",
+    "apps.taskcore.tag3": "IndexedDB",
+    "apps.taskcore.tag4": "8 idiomas",
+    "apps.taskcore.tag5": "Planificación",
+    "apps.taskcore.tag6": "Kanban",
+    "apps.taskcore.tag7": "Matriz de Eisenhower",
+    "apps.taskcore.tag8": "Cronograma Gantt",
+    "apps.taskcore.tag9": "Pomodoro",
     "status.active": "Activa",
     "card.independent": "PWA independiente · funciona sin el portal",
     "card.inUse": "En uso en este dispositivo",

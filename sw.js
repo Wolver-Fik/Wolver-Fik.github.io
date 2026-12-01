@@ -1,5 +1,5 @@
 /* Wolver-Fik Suite — service worker del portal hub. */
-const CACHE = 'wf-suite-v1.2.2';
+const CACHE = 'wf-suite-v1.2.3';
 
 const CORE_ASSETS = [
   './',
@@ -28,7 +28,7 @@ const HUB_ROOT = new URL('./', SCOPE).href;
 const HUB_INDEX = new URL('./index.html', SCOPE).href;
 const HUB_URLS = new Set(CORE_ASSETS.map((path) => new URL(path, SCOPE).href));
 
-/* El hub y las siete PWA comparten origen, pero no caché. Solo gestionamos los
+/* El hub y las ocho PWA comparten origen, pero no caché. Solo gestionamos los
  * archivos del portal: las rutas /PulseFit/, /ClearWallet/, etc. las atiende
  * el service worker de cada aplicación. */
 function hubTarget(url) {

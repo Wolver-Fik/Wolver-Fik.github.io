@@ -1,5 +1,5 @@
 /* Wolver-Fik Suite — Japanese (ja) UI strings.
- * Todas las claves están alineadas con js/i18n/en.js (127 claves).
+ * Todas las claves están alineadas con js/i18n/en.js (137 claves).
  */
 (function (global) {
   'use strict';
@@ -18,7 +18,7 @@
     "header.language": "言語",
     "hero.eyebrow": "コントロールセンター",
     "hero.title": "すべてのアプリを、ひとつのエコシステムに。",
-    "hero.lead": "オフラインファーストでプライベートな7つのアプリ。アカウントもサーバーも不要。データはいつでもあなたと一緒です。",
+    "hero.lead": "オフラインファーストでプライベートな8つのアプリ。アカウントもサーバーも不要。データはいつでもあなたと一緒です。",
     "hero.explore": "アプリを見る",
     "hero.github": "GitHub プロフィール",
     "pillars.label": "スイートの特徴",
@@ -32,7 +32,7 @@
     "pillars.portability.text": "必要なときにデータを書き出し・読み込みできます。",
     "catalog.eyebrow": "カタログ",
     "catalog.title": "次のツールを選ぶ",
-    "catalog.subtitle": "日常のために作られた7つのアプリ。開いてインストールするだけですぐ使えます。",
+    "catalog.subtitle": "日常のために作られた8つのアプリ。開いてインストールするだけですぐ使えます。",
     "catalog.searchLabel": "アプリを検索",
     "catalog.searchPlaceholder": "名前・機能・カテゴリで検索…",
     "catalog.clear": "検索をクリア",
@@ -116,6 +116,16 @@
     "apps.habitforge.tag2": "Offline-First",
     "apps.habitforge.tag3": "IndexedDB",
     "apps.habitforge.tag4": "8言語",
+    "apps.taskcore.desc": "100%オフラインファーストの総合プロジェクト・タスク管理アプリ。カンバンボード、アイゼンハワー・マトリクス、対話型ガントチャート、ポモドーロ集中モード、繰り返しタスク、ローカル分析を備えています。",
+    "apps.taskcore.tag1": "PWA",
+    "apps.taskcore.tag2": "Offline-First",
+    "apps.taskcore.tag3": "IndexedDB",
+    "apps.taskcore.tag4": "8言語",
+    "apps.taskcore.tag5": "計画",
+    "apps.taskcore.tag6": "カンバン",
+    "apps.taskcore.tag7": "アイゼンハワー・マトリクス",
+    "apps.taskcore.tag8": "ガントチャート",
+    "apps.taskcore.tag9": "ポモドーロ",
     "status.active": "有効",
     "card.independent": "独立したPWA · ポータルなしで動作",
     "card.inUse": "このデバイスで使用中",

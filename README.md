@@ -24,8 +24,8 @@ The official hub for the Wolver-Fik Progressive Web Apps: a dark editorial comma
 - **Privacy by design** — no analytics, no external fonts, no backend. Language preference stays in `localStorage`.
 - **8 languages** — English, Spanish, Portuguese, French, Italian, German, Russian and Japanese, with automatic detection via `navigator.language`.
 - **Instant catalog** — live search with accent-insensitive matching plus four category filters.
-- **Refreshed app catalog** — all seven cards surface the newest features through updated descriptions and searchable tags.
-- **Fresh offline build** — service worker cache bumped to `wf-suite-v1.2.2` so returning visitors get the latest catalog immediately.
+- **Refreshed app catalog** — all eight cards surface the newest features through updated descriptions and searchable tags.
+- **Fresh offline build** — service worker cache bumped to `wf-suite-v1.2.3` so returning visitors get the latest catalog immediately.
 - **Mobile hardened** — `viewport-fit=cover`, safe-area insets for iPhone/Android and maskable icons.
 - **Portable** — every app in the suite imports and exports its data as JSON/CSV.
 
@@ -40,8 +40,9 @@ The official hub for the Wolver-Fik Progressive Web Apps: a dark editorial comma
 | SleepTrack | Health & Wellness | [wolver-fik.github.io/SleepTrack](https://wolver-fik.github.io/SleepTrack/) |
 | StudyFlow | Productivity & Study | [wolver-fik.github.io/StudyFlow](https://wolver-fik.github.io/StudyFlow/) |
 | HabitForge | Productivity & Study | [wolver-fik.github.io/HabitForge](https://wolver-fik.github.io/HabitForge/) |
+| TaskCore | Productivity & Study | [wolver-fik.github.io/TaskCore](https://wolver-fik.github.io/TaskCore/) |
 
-HabitForge source code: [Wolver-Fik/HabitForge](https://github.com/Wolver-Fik/HabitForge). Every app is displayed as `v1.5` in the portal while keeping its own service-worker version.
+TaskCore source code: [Wolver-Fik/TaskCore](https://github.com/Wolver-Fik/TaskCore) · HabitForge source code: [Wolver-Fik/HabitForge](https://github.com/Wolver-Fik/HabitForge). Every app is displayed as `v1.5` in the portal while keeping its own service-worker version.
 
 ## Structure
 
@@ -54,7 +55,7 @@ HabitForge source code: [Wolver-Fik/HabitForge](https://github.com/Wolver-Fik/Ha
 ├── js/i18n/*.js             # Eight modular locale dictionaries (key parity enforced)
 ├── icons/                   # icon.svg + PNG 180/192/512 (Pillow generated)
 ├── manifest.webmanifest     # Installable PWA metadata
-├── sw.js                    # wf-suite-v1.2.2 cache strategy
+├── sw.js                    # wf-suite-v1.2.3 cache strategy
 ├── LICENSE                  # PolyForm Noncommercial License 1.0.0
 └── README.md
 ```
@@ -79,8 +80,8 @@ Centro de mando oficial de las Progressive Web Apps de Wolver-Fik: una interfaz 
 - **Privacidad por diseño** — sin analíticas, fuentes externas ni backend. El idioma se guarda en `localStorage`.
 - **8 idiomas** — inglés, español, portugués, francés, italiano, alemán, ruso y japonés, con detección automática vía `navigator.language`.
 - **Catálogo instantáneo** — búsqueda en vivo sin distinguir tildes y cuatro filtros por categoría.
-- **Catálogo actualizado** — las siete tarjetas muestran las funciones más recientes mediante descripciones y etiquetas buscables actualizadas.
-- **Compilación offline renovada** — caché del service worker actualizada a `wf-suite-v1.2.2` para que los visitantes recurrentes vean el catálogo al instante.
+- **Catálogo actualizado** — las ocho tarjetas muestran las funciones más recientes mediante descripciones y etiquetas buscables actualizadas.
+- **Compilación offline renovada** — caché del service worker actualizada a `wf-suite-v1.2.3` para que los visitantes recurrentes vean el catálogo al instante.
 - **Blindaje móvil** — `viewport-fit=cover`, `safe-area-inset` para iPhone/Android e iconos maskable.
 - **Portabilidad** — cada app de la suite importa y exporta sus datos en JSON/CSV.
 

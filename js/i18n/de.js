@@ -1,5 +1,5 @@
 /* Wolver-Fik Suite — German (de) UI strings.
- * Todas las claves están alineadas con js/i18n/en.js (127 claves).
+ * Todas las claves están alineadas con js/i18n/en.js (137 claves).
  */
 (function (global) {
   'use strict';
@@ -18,7 +18,7 @@
     "header.language": "Sprache",
     "hero.eyebrow": "DAS KOMMANDOZENTRUM",
     "hero.title": "Deine Apps, ein Ökosystem.",
-    "hero.lead": "Sieben Offline-First-Apps, privat und portabel. Keine Konten, keine Server: Deine Daten reisen mit dir.",
+    "hero.lead": "Acht Offline-First-Apps, privat und portabel. Keine Konten, keine Server: Deine Daten reisen mit dir.",
     "hero.explore": "Apps entdecken",
     "hero.github": "GitHub-Profil",
     "pillars.label": "Säulen der Suite",
@@ -32,7 +32,7 @@
     "pillars.portability.text": "Exportiere und importiere deine Daten, wann immer du willst.",
     "catalog.eyebrow": "DER KATALOG",
     "catalog.title": "Wähle dein nächstes Werkzeug",
-    "catalog.subtitle": "Sieben Apps für den echten Alltag. Öffne eine, installiere sie und leg direkt los.",
+    "catalog.subtitle": "Acht Apps für den echten Alltag. Öffne eine, installiere sie und leg direkt los.",
     "catalog.searchLabel": "Apps suchen",
     "catalog.searchPlaceholder": "Nach Name, Funktion oder Kategorie suchen…",
     "catalog.clear": "Suche löschen",
@@ -116,6 +116,16 @@
     "apps.habitforge.tag2": "Offline-First",
     "apps.habitforge.tag3": "IndexedDB",
     "apps.habitforge.tag4": "8 Sprachen",
+    "apps.taskcore.desc": "Umfassender 100 % Offline-First-Projekt- und Aufgabenmanager mit Kanban-Boards, Eisenhower-Matrix, interaktivem Gantt-Zeitplan, Pomodoro-Fokusmodus, wiederkehrenden Aufgaben und lokalen Einblicken.",
+    "apps.taskcore.tag1": "PWA",
+    "apps.taskcore.tag2": "Offline-First",
+    "apps.taskcore.tag3": "IndexedDB",
+    "apps.taskcore.tag4": "8 Sprachen",
+    "apps.taskcore.tag5": "Planung",
+    "apps.taskcore.tag6": "Kanban",
+    "apps.taskcore.tag7": "Eisenhower-Matrix",
+    "apps.taskcore.tag8": "Gantt-Zeitplan",
+    "apps.taskcore.tag9": "Pomodoro",
     "status.active": "Aktiv",
     "card.independent": "Unabhängige PWA · funktioniert ohne das Portal",
     "card.inUse": "Auf diesem Gerät verwendet",

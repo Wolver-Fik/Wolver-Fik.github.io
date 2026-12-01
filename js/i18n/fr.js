@@ -1,5 +1,5 @@
 /* Wolver-Fik Suite — French (fr) UI strings.
- * Todas las claves están alineadas con js/i18n/en.js (127 claves).
+ * Todas las claves están alineadas con js/i18n/en.js (137 claves).
  */
 (function (global) {
   'use strict';
@@ -18,7 +18,7 @@
     "header.language": "Langue",
     "hero.eyebrow": "LE CENTRE DE COMMANDE",
     "hero.title": "Vos applications, un seul écosystème.",
-    "hero.lead": "Sept applications offline-first, privées et portables. Sans compte, sans serveur : vos données voyagent avec vous.",
+    "hero.lead": "Huit applications offline-first, privées et portables. Sans compte, sans serveur : vos données voyagent avec vous.",
     "hero.explore": "Explorer les applications",
     "hero.github": "Profil GitHub",
     "pillars.label": "Piliers de la suite",
@@ -32,7 +32,7 @@
     "pillars.portability.text": "Exportez et importez vos données quand vous le souhaitez.",
     "catalog.eyebrow": "LE CATALOGUE",
     "catalog.title": "Choisissez votre prochain outil",
-    "catalog.subtitle": "Sept applications pensées pour la vie réelle. Ouvrez-en une, installez-la et commencez tout de suite.",
+    "catalog.subtitle": "Huit applications pensées pour la vie réelle. Ouvrez-en une, installez-la et commencez tout de suite.",
     "catalog.searchLabel": "Rechercher des applications",
     "catalog.searchPlaceholder": "Rechercher par nom, fonction ou catégorie…",
     "catalog.clear": "Effacer la recherche",
@@ -116,6 +116,16 @@
     "apps.habitforge.tag2": "Offline-First",
     "apps.habitforge.tag3": "IndexedDB",
     "apps.habitforge.tag4": "8 langues",
+    "apps.taskcore.desc": "Gestionnaire complet de projets et de tâches 100 % offline-first avec tableaux Kanban, matrice d’Eisenhower, diagramme de Gantt interactif, mode focus Pomodoro, tâches récurrentes et analyses locales.",
+    "apps.taskcore.tag1": "PWA",
+    "apps.taskcore.tag2": "Offline-First",
+    "apps.taskcore.tag3": "IndexedDB",
+    "apps.taskcore.tag4": "8 langues",
+    "apps.taskcore.tag5": "Planification",
+    "apps.taskcore.tag6": "Kanban",
+    "apps.taskcore.tag7": "Matrice d’Eisenhower",
+    "apps.taskcore.tag8": "Diagramme de Gantt",
+    "apps.taskcore.tag9": "Pomodoro",
     "status.active": "Active",
     "card.independent": "PWA autonome · fonctionne sans le portail",
     "card.inUse": "Utilisée sur cet appareil",

@@ -53,6 +53,12 @@
       '<path d="M32 12.5c1.8 5.3 7.5 8.2 7.5 15.2a7.5 7.5 0 0 1-15 0c0-2.8 1.3-5 3.2-6.8.3 3.8 2 5.2 3 5.2 2.1 0 3-3.4 1.3-13.4Z" fill="#D97706" fill-opacity=".3" stroke="#F59E0B" stroke-width="2.8" stroke-linejoin="round"/>' +
       '<path d="M21 40h22l-3 6H24l-3-6Z" fill="#B45309" fill-opacity=".38" stroke="#D97706" stroke-width="2.8" stroke-linejoin="round"/>' +
       '<path d="M17 49.5h30M25 46v6.5M39 46v6.5" fill="none" stroke="#D97706" stroke-width="2.8" stroke-linecap="round"/>'
+    ),
+    taskcore: mark(
+      '<rect x="4" y="4" width="56" height="56" rx="16" fill="#3B82F6" fill-opacity=".12" stroke="#6366F1" stroke-opacity=".38"/>' +
+      '<polygon points="32,13 48,22.2 48,41.8 32,51 16,41.8 16,22.2" fill="#6366F1" fill-opacity=".18" stroke="#3B82F6" stroke-width="2.8" stroke-linejoin="round"/>' +
+      '<path d="M25 22h14" stroke="#A5B4FC" stroke-width="2.4" stroke-linecap="round"/>' +
+      '<path d="M23.5 33 29.5 39 41 27" fill="none" stroke="#93C5FD" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>'
     )
   };
 
@@ -159,6 +165,20 @@
       tags: ['apps.habitforge.tag1', 'apps.habitforge.tag2', 'apps.habitforge.tag3', 'apps.habitforge.tag4'],
       url: 'https://wolver-fik.github.io/HabitForge/',
       source: 'https://github.com/Wolver-Fik/HabitForge'
+    },
+    {
+      id: 'taskcore',
+      name: 'TaskCore',
+      category: 'productivity',
+      version: 'v1.5',
+      status: 'active',
+      storageKeys: ['taskcore-v1'],
+      cachePrefixes: ['taskcore-v'],
+      accent: '#3B82F6',
+      icon: ICONS.taskcore,
+      tags: ['apps.taskcore.tag1', 'apps.taskcore.tag2', 'apps.taskcore.tag3', 'apps.taskcore.tag4', 'apps.taskcore.tag5', 'apps.taskcore.tag6', 'apps.taskcore.tag7', 'apps.taskcore.tag8', 'apps.taskcore.tag9'],
+      url: 'https://wolver-fik.github.io/TaskCore/',
+      source: 'https://github.com/Wolver-Fik/TaskCore'
     }
   ];
 })(window);

@@ -1,5 +1,5 @@
 /* Wolver-Fik Suite — Russian (ru) UI strings.
- * Todas las claves están alineadas con js/i18n/en.js (127 claves).
+ * Todas las claves están alineadas con js/i18n/en.js (137 claves).
  */
 (function (global) {
   'use strict';
@@ -18,7 +18,7 @@
     "header.language": "Язык",
     "hero.eyebrow": "ЦЕНТР УПРАВЛЕНИЯ",
     "hero.title": "Ваши приложения — одна экосистема.",
-    "hero.lead": "Семь приложений с офлайн-приоритетом: приватные и портативные. Без аккаунтов и серверов — ваши данные всегда с вами.",
+    "hero.lead": "Восемь приложений с офлайн-приоритетом: приватные и портативные. Без аккаунтов и серверов — ваши данные всегда с вами.",
     "hero.explore": "Открыть каталог",
     "hero.github": "Профиль на GitHub",
     "pillars.label": "Принципы экосистемы",
@@ -32,7 +32,7 @@
     "pillars.portability.text": "Экспортируйте и импортируйте данные в любое время.",
     "catalog.eyebrow": "КАТАЛОГ",
     "catalog.title": "Выберите следующий инструмент",
-    "catalog.subtitle": "Семь приложений для реальной жизни. Откройте, установите и начинайте пользоваться.",
+    "catalog.subtitle": "Восемь приложений для реальной жизни. Откройте, установите и начинайте пользоваться.",
     "catalog.searchLabel": "Поиск приложений",
     "catalog.searchPlaceholder": "Поиск по названию, функции или категории…",
     "catalog.clear": "Очистить поиск",
@@ -116,6 +116,16 @@
     "apps.habitforge.tag2": "Offline-First",
     "apps.habitforge.tag3": "IndexedDB",
     "apps.habitforge.tag4": "8 языков",
+    "apps.taskcore.desc": "Комплексный менеджер проектов и задач со 100% офлайн-приоритетом: доски Kanban, матрица Эйзенхауэра, интерактивная диаграмма Ганта, режим фокуса Pomodoro, повторяющиеся задачи и локальная аналитика.",
+    "apps.taskcore.tag1": "PWA",
+    "apps.taskcore.tag2": "Offline-First",
+    "apps.taskcore.tag3": "IndexedDB",
+    "apps.taskcore.tag4": "8 языков",
+    "apps.taskcore.tag5": "Планирование",
+    "apps.taskcore.tag6": "Kanban",
+    "apps.taskcore.tag7": "Матрица Эйзенхауэра",
+    "apps.taskcore.tag8": "Диаграмма Ганта",
+    "apps.taskcore.tag9": "Pomodoro",
     "status.active": "Активно",
     "card.independent": "Независимое PWA · работает без портала",
     "card.inUse": "Используется на этом устройстве",

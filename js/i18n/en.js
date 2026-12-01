@@ -1,5 +1,5 @@
 /* Wolver-Fik Suite — English (en) UI strings.
- * Todas las claves están alineadas con js/i18n/en.js (127 claves).
+ * Todas las claves están alineadas con js/i18n/en.js (137 claves).
  */
 (function (global) {
   'use strict';
@@ -18,7 +18,7 @@
     "header.language": "Language",
     "hero.eyebrow": "THE COMMAND CENTER",
     "hero.title": "Your apps, one ecosystem.",
-    "hero.lead": "Seven offline-first, private and portable apps. No accounts, no servers: your data travels with you.",
+    "hero.lead": "Eight offline-first, private and portable apps. No accounts, no servers: your data travels with you.",
     "hero.explore": "Explore apps",
     "hero.github": "GitHub profile",
     "pillars.label": "Suite pillars",
@@ -32,7 +32,7 @@
     "pillars.portability.text": "Export and import your data whenever you want.",
     "catalog.eyebrow": "THE CATALOG",
     "catalog.title": "Choose your next tool",
-    "catalog.subtitle": "Seven apps built for real life. Open one, install it, and start right away.",
+    "catalog.subtitle": "Eight apps built for real life. Open one, install it, and start right away.",
     "catalog.searchLabel": "Search apps",
     "catalog.searchPlaceholder": "Search by name, feature or category…",
     "catalog.clear": "Clear search",
@@ -116,6 +116,16 @@
     "apps.habitforge.tag2": "Offline-First",
     "apps.habitforge.tag3": "IndexedDB",
     "apps.habitforge.tag4": "8 Languages",
+    "apps.taskcore.desc": "Comprehensive 100% offline-first project and task manager with Kanban boards, Eisenhower Matrix, interactive Gantt timeline, Pomodoro focus mode, recurring tasks and local insights.",
+    "apps.taskcore.tag1": "PWA",
+    "apps.taskcore.tag2": "Offline-First",
+    "apps.taskcore.tag3": "IndexedDB",
+    "apps.taskcore.tag4": "8 Languages",
+    "apps.taskcore.tag5": "Planning",
+    "apps.taskcore.tag6": "Kanban",
+    "apps.taskcore.tag7": "Eisenhower Matrix",
+    "apps.taskcore.tag8": "Gantt timeline",
+    "apps.taskcore.tag9": "Pomodoro",
     "status.active": "Active",
     "card.independent": "Independent PWA · works without the portal",
     "card.inUse": "In use on this device",
