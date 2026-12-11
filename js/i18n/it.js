@@ -1,5 +1,5 @@
 /* Wolver-Fik Suite — Italian (it) UI strings.
- * Todas las claves están alineadas con js/i18n/en.js (142 claves).
+ * Todas las claves están alineadas con js/i18n/en.js (152 claves).
  */
 (function (global) {
   'use strict';
@@ -18,7 +18,7 @@
     "header.language": "Lingua",
     "hero.eyebrow": "IL CENTRO DI COMANDO",
     "hero.title": "Le tue app, un solo ecosistema.",
-    "hero.lead": "Otto app offline-first, private e portatili. Nessun account, nessun server: i tuoi dati viaggiano con te.",
+    "hero.lead": "Nove app offline-first, private e portatili. Nessun account, nessun server: i tuoi dati viaggiano con te.",
     "hero.explore": "Esplora le app",
     "hero.github": "Profilo GitHub",
     "pillars.label": "Pilastri della suite",
@@ -32,7 +32,7 @@
     "pillars.portability.text": "Esporta e importa i tuoi dati quando vuoi.",
     "catalog.eyebrow": "IL CATALOGO",
     "catalog.title": "Scegli il tuo prossimo strumento",
-    "catalog.subtitle": "Otto app pensate per la vita reale. Aprine una, installala e inizia subito.",
+    "catalog.subtitle": "Nove app pensate per la vita reale. Aprine una, installala e inizia subito.",
     "catalog.searchLabel": "Cerca app",
     "catalog.searchPlaceholder": "Cerca per nome, funzione o categoria…",
     "catalog.clear": "Cancella ricerca",
@@ -131,6 +131,16 @@
     "apps.taskcore.tag7": "Matrice di Eisenhower",
     "apps.taskcore.tag8": "Cronoprogramma Gantt",
     "apps.taskcore.tag9": "Pomodoro",
+    "apps.watchlog.desc": "Sala di proiezione privata 100% offline-first per serie, film e anime con avanzamento per stagione/episodio e minuto esatto, salto filler, ricerca multisorgente senza chiavi API e report annuale.",
+    "apps.watchlog.tag1": "PWA",
+    "apps.watchlog.tag2": "Offline-First",
+    "apps.watchlog.tag3": "IndexedDB",
+    "apps.watchlog.tag4": "8 lingue",
+    "apps.watchlog.tag5": "Serie e Anime",
+    "apps.watchlog.tag6": "Salto filler",
+    "apps.watchlog.tag7": "Ricerca multisorgente",
+    "apps.watchlog.tag8": "Contatore Rewatch",
+    "apps.watchlog.tag9": "Report annuale",
     "status.active": "Attiva",
     "card.independent": "PWA indipendente · funziona senza il portale",
     "card.inUse": "In uso su questo dispositivo",

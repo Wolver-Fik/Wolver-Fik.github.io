@@ -1,5 +1,5 @@
 /* Wolver-Fik Suite — Russian (ru) UI strings.
- * Todas las claves están alineadas con js/i18n/en.js (142 claves).
+ * Todas las claves están alineadas con js/i18n/en.js (152 claves).
  */
 (function (global) {
   'use strict';
@@ -18,7 +18,7 @@
     "header.language": "Язык",
     "hero.eyebrow": "ЦЕНТР УПРАВЛЕНИЯ",
     "hero.title": "Ваши приложения — одна экосистема.",
-    "hero.lead": "Восемь приложений с офлайн-приоритетом: приватные и портативные. Без аккаунтов и серверов — ваши данные всегда с вами.",
+    "hero.lead": "Девять приложений с офлайн-приоритетом: приватные и портативные. Без аккаунтов и серверов — ваши данные всегда с вами.",
     "hero.explore": "Открыть каталог",
     "hero.github": "Профиль на GitHub",
     "pillars.label": "Принципы экосистемы",
@@ -32,7 +32,7 @@
     "pillars.portability.text": "Экспортируйте и импортируйте данные в любое время.",
     "catalog.eyebrow": "КАТАЛОГ",
     "catalog.title": "Выберите следующий инструмент",
-    "catalog.subtitle": "Восемь приложений для реальной жизни. Откройте, установите и начинайте пользоваться.",
+    "catalog.subtitle": "Девять приложений для реальной жизни. Откройте, установите и начинайте пользоваться.",
     "catalog.searchLabel": "Поиск приложений",
     "catalog.searchPlaceholder": "Поиск по названию, функции или категории…",
     "catalog.clear": "Очистить поиск",
@@ -131,6 +131,16 @@
     "apps.taskcore.tag7": "Матрица Эйзенхауэра",
     "apps.taskcore.tag8": "Диаграмма Ганта",
     "apps.taskcore.tag9": "Pomodoro",
+    "apps.watchlog.desc": "Приватный кинозал со 100% офлайн-приоритетом для сериалов, фильмов и аниме: прогресс по сезону, серии и точной минуте, пропуск филлеров, мультиисточниковый поиск без API-ключей и годовой отчёт.",
+    "apps.watchlog.tag1": "PWA",
+    "apps.watchlog.tag2": "Offline-First",
+    "apps.watchlog.tag3": "IndexedDB",
+    "apps.watchlog.tag4": "8 языков",
+    "apps.watchlog.tag5": "Сериалы и аниме",
+    "apps.watchlog.tag6": "Пропуск филлеров",
+    "apps.watchlog.tag7": "Мультиисточниковый поиск",
+    "apps.watchlog.tag8": "Счётчик пересмотров",
+    "apps.watchlog.tag9": "Годовой отчёт",
     "status.active": "Активно",
     "card.independent": "Независимое PWA · работает без портала",
     "card.inUse": "Используется на этом устройстве",

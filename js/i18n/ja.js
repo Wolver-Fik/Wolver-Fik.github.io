@@ -1,5 +1,5 @@
 /* Wolver-Fik Suite — Japanese (ja) UI strings.
- * Todas las claves están alineadas con js/i18n/en.js (142 claves).
+ * Todas las claves están alineadas con js/i18n/en.js (152 claves).
  */
 (function (global) {
   'use strict';
@@ -18,7 +18,7 @@
     "header.language": "言語",
     "hero.eyebrow": "コントロールセンター",
     "hero.title": "すべてのアプリを、ひとつのエコシステムに。",
-    "hero.lead": "オフラインファーストでプライベートな8つのアプリ。アカウントもサーバーも不要。データはいつでもあなたと一緒です。",
+    "hero.lead": "オフラインファーストでプライベートな9つのアプリ。アカウントもサーバーも不要。データはいつでもあなたと一緒です。",
     "hero.explore": "アプリを見る",
     "hero.github": "GitHub プロフィール",
     "pillars.label": "スイートの特徴",
@@ -32,7 +32,7 @@
     "pillars.portability.text": "必要なときにデータを書き出し・読み込みできます。",
     "catalog.eyebrow": "カタログ",
     "catalog.title": "次のツールを選ぶ",
-    "catalog.subtitle": "日常のために作られた8つのアプリ。開いてインストールするだけですぐ使えます。",
+    "catalog.subtitle": "日常のために作られた9つのアプリ。開いてインストールするだけですぐ使えます。",
     "catalog.searchLabel": "アプリを検索",
     "catalog.searchPlaceholder": "名前・機能・カテゴリで検索…",
     "catalog.clear": "検索をクリア",
@@ -131,6 +131,16 @@
     "apps.taskcore.tag7": "アイゼンハワー・マトリクス",
     "apps.taskcore.tag8": "ガントチャート",
     "apps.taskcore.tag9": "ポモドーロ",
+    "apps.watchlog.desc": "ドラマ・映画・アニメ向けの100%オフラインファーストなプライベート上映室。シーズン/話数・分単位の進捗、フィラー回避、APIキー不要のマルチソース検索、年間レポートを備えています。",
+    "apps.watchlog.tag1": "PWA",
+    "apps.watchlog.tag2": "Offline-First",
+    "apps.watchlog.tag3": "IndexedDB",
+    "apps.watchlog.tag4": "8言語",
+    "apps.watchlog.tag5": "ドラマ＆アニメ",
+    "apps.watchlog.tag6": "フィラースキップ",
+    "apps.watchlog.tag7": "マルチソース検索",
+    "apps.watchlog.tag8": "再視聴トラッカー",
+    "apps.watchlog.tag9": "年間レポート",
     "status.active": "有効",
     "card.independent": "独立したPWA · ポータルなしで動作",
     "card.inUse": "このデバイスで使用中",

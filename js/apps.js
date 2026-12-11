@@ -59,6 +59,13 @@
       '<polygon points="32,13 48,22.2 48,41.8 32,51 16,41.8 16,22.2" fill="#6366F1" fill-opacity=".18" stroke="#3B82F6" stroke-width="2.8" stroke-linejoin="round"/>' +
       '<path d="M25 22h14" stroke="#A5B4FC" stroke-width="2.4" stroke-linecap="round"/>' +
       '<path d="M23.5 33 29.5 39 41 27" fill="none" stroke="#93C5FD" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>'
+    ),
+    watchlog: mark(
+      '<rect x="4" y="4" width="56" height="56" rx="16" fill="#E11D48" fill-opacity=".12" stroke="#F43F5E" stroke-opacity=".38"/>' +
+      '<path d="M13 19.5 48 13l1 5.5-35 6.5-1-5.5Z" fill="#E11D48" fill-opacity=".28" stroke="#F43F5E" stroke-width="2.6" stroke-linejoin="round"/>' +
+      '<path d="M21 18l3.5 5M31 16.2l3 4.9M41 14.3l3 4.9" stroke="#FDA4AF" stroke-width="2.2" stroke-linecap="round"/>' +
+      '<rect x="14" y="27" width="36" height="22" rx="3.5" fill="#E11D48" fill-opacity=".18" stroke="#F43F5E" stroke-width="2.8" stroke-linejoin="round"/>' +
+      '<polygon points="28.5,33 28.5,43 37.5,38" fill="#FDA4AF"/>'
     )
   };
 
@@ -179,6 +186,20 @@
       tags: ['apps.taskcore.tag1', 'apps.taskcore.tag2', 'apps.taskcore.tag3', 'apps.taskcore.tag4', 'apps.taskcore.tag5', 'apps.taskcore.tag6', 'apps.taskcore.tag7', 'apps.taskcore.tag8', 'apps.taskcore.tag9'],
       url: 'https://wolver-fik.github.io/TaskCore/',
       source: 'https://github.com/Wolver-Fik/TaskCore'
+    },
+    {
+      id: 'watchlog',
+      name: 'WatchLog',
+      category: 'leisure',
+      version: 'v1.5',
+      status: 'active',
+      storageKeys: ['watchlog-v1'],
+      cachePrefixes: ['watchlog-v'],
+      accent: '#E11D48',
+      icon: ICONS.watchlog,
+      tags: ['apps.watchlog.tag1', 'apps.watchlog.tag2', 'apps.watchlog.tag3', 'apps.watchlog.tag4', 'apps.watchlog.tag5', 'apps.watchlog.tag6', 'apps.watchlog.tag7', 'apps.watchlog.tag8', 'apps.watchlog.tag9'],
+      url: 'https://wolver-fik.github.io/WatchLog/',
+      source: 'https://github.com/Wolver-Fik/WatchLog'
     }
   ];
 })(window);

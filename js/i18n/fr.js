@@ -1,5 +1,5 @@
 /* Wolver-Fik Suite — French (fr) UI strings.
- * Todas las claves están alineadas con js/i18n/en.js (142 claves).
+ * Todas las claves están alineadas con js/i18n/en.js (152 claves).
  */
 (function (global) {
   'use strict';
@@ -18,7 +18,7 @@
     "header.language": "Langue",
     "hero.eyebrow": "LE CENTRE DE COMMANDE",
     "hero.title": "Vos applications, un seul écosystème.",
-    "hero.lead": "Huit applications offline-first, privées et portables. Sans compte, sans serveur : vos données voyagent avec vous.",
+    "hero.lead": "Neuf applications offline-first, privées et portables. Sans compte, sans serveur : vos données voyagent avec vous.",
     "hero.explore": "Explorer les applications",
     "hero.github": "Profil GitHub",
     "pillars.label": "Piliers de la suite",
@@ -32,7 +32,7 @@
     "pillars.portability.text": "Exportez et importez vos données quand vous le souhaitez.",
     "catalog.eyebrow": "LE CATALOGUE",
     "catalog.title": "Choisissez votre prochain outil",
-    "catalog.subtitle": "Huit applications pensées pour la vie réelle. Ouvrez-en une, installez-la et commencez tout de suite.",
+    "catalog.subtitle": "Neuf applications pensées pour la vie réelle. Ouvrez-en une, installez-la et commencez tout de suite.",
     "catalog.searchLabel": "Rechercher des applications",
     "catalog.searchPlaceholder": "Rechercher par nom, fonction ou catégorie…",
     "catalog.clear": "Effacer la recherche",
@@ -131,6 +131,16 @@
     "apps.taskcore.tag7": "Matrice d’Eisenhower",
     "apps.taskcore.tag8": "Diagramme de Gantt",
     "apps.taskcore.tag9": "Pomodoro",
+    "apps.watchlog.desc": "Salle de projection privée 100 % offline-first pour séries, films et anime avec progression par saison/épisode et minute exacte, saut de filler, recherche multisource sans clés API et bilan annuel.",
+    "apps.watchlog.tag1": "PWA",
+    "apps.watchlog.tag2": "Offline-First",
+    "apps.watchlog.tag3": "IndexedDB",
+    "apps.watchlog.tag4": "8 langues",
+    "apps.watchlog.tag5": "Séries et Anime",
+    "apps.watchlog.tag6": "Saut de filler",
+    "apps.watchlog.tag7": "Recherche multisource",
+    "apps.watchlog.tag8": "Suivi Rewatch",
+    "apps.watchlog.tag9": "Bilan annuel",
     "status.active": "Active",
     "card.independent": "PWA autonome · fonctionne sans le portail",
     "card.inUse": "Utilisée sur cet appareil",

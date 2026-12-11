@@ -1,5 +1,5 @@
 /* Wolver-Fik Suite — German (de) UI strings.
- * Todas las claves están alineadas con js/i18n/en.js (142 claves).
+ * Todas las claves están alineadas con js/i18n/en.js (152 claves).
  */
 (function (global) {
   'use strict';
@@ -18,7 +18,7 @@
     "header.language": "Sprache",
     "hero.eyebrow": "DAS KOMMANDOZENTRUM",
     "hero.title": "Deine Apps, ein Ökosystem.",
-    "hero.lead": "Acht Offline-First-Apps, privat und portabel. Keine Konten, keine Server: Deine Daten reisen mit dir.",
+    "hero.lead": "Neun Offline-First-Apps, privat und portabel. Keine Konten, keine Server: Deine Daten reisen mit dir.",
     "hero.explore": "Apps entdecken",
     "hero.github": "GitHub-Profil",
     "pillars.label": "Säulen der Suite",
@@ -32,7 +32,7 @@
     "pillars.portability.text": "Exportiere und importiere deine Daten, wann immer du willst.",
     "catalog.eyebrow": "DER KATALOG",
     "catalog.title": "Wähle dein nächstes Werkzeug",
-    "catalog.subtitle": "Acht Apps für den echten Alltag. Öffne eine, installiere sie und leg direkt los.",
+    "catalog.subtitle": "Neun Apps für den echten Alltag. Öffne eine, installiere sie und leg direkt los.",
     "catalog.searchLabel": "Apps suchen",
     "catalog.searchPlaceholder": "Nach Name, Funktion oder Kategorie suchen…",
     "catalog.clear": "Suche löschen",
@@ -131,6 +131,16 @@
     "apps.taskcore.tag7": "Eisenhower-Matrix",
     "apps.taskcore.tag8": "Gantt-Zeitplan",
     "apps.taskcore.tag9": "Pomodoro",
+    "apps.watchlog.desc": "Privater 100 % Offline-First-Vorführraum für Serien, Filme und Anime mit Fortschritt nach Staffel/Episode und exakter Minute, Filler-Überspringen, Multi-Quellen-Suche ohne API-Keys und Jahresbericht.",
+    "apps.watchlog.tag1": "PWA",
+    "apps.watchlog.tag2": "Offline-First",
+    "apps.watchlog.tag3": "IndexedDB",
+    "apps.watchlog.tag4": "8 Sprachen",
+    "apps.watchlog.tag5": "Serien & Anime",
+    "apps.watchlog.tag6": "Filler überspringen",
+    "apps.watchlog.tag7": "Multi-Quellen-Suche",
+    "apps.watchlog.tag8": "Rewatch-Zähler",
+    "apps.watchlog.tag9": "Jahresbericht",
     "status.active": "Aktiv",
     "card.independent": "Unabhängige PWA · funktioniert ohne das Portal",
     "card.inUse": "Auf diesem Gerät verwendet",

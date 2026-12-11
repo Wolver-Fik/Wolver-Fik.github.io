@@ -1,5 +1,5 @@
 /* Wolver-Fik Suite — Portuguese (pt) UI strings.
- * Todas las claves están alineadas con js/i18n/en.js (142 claves).
+ * Todas las claves están alineadas con js/i18n/en.js (152 claves).
  */
 (function (global) {
   'use strict';
@@ -18,7 +18,7 @@
     "header.language": "Idioma",
     "hero.eyebrow": "O CENTRO DE COMANDO",
     "hero.title": "Seus apps, um único ecossistema.",
-    "hero.lead": "Oito aplicativos offline-first, privados e portáteis. Sem contas, sem servidores: seus dados viajam com você.",
+    "hero.lead": "Nove aplicativos offline-first, privados e portáteis. Sem contas, sem servidores: seus dados viajam com você.",
     "hero.explore": "Explorar aplicativos",
     "hero.github": "Perfil no GitHub",
     "pillars.label": "Pilares da suíte",
@@ -32,7 +32,7 @@
     "pillars.portability.text": "Exporte e importe suas informações quando quiser.",
     "catalog.eyebrow": "O CATÁLOGO",
     "catalog.title": "Escolha sua próxima ferramenta",
-    "catalog.subtitle": "Oito aplicativos feitos para a vida real. Abra um, instale e comece agora.",
+    "catalog.subtitle": "Nove aplicativos feitos para a vida real. Abra um, instale e comece agora.",
     "catalog.searchLabel": "Buscar aplicativos",
     "catalog.searchPlaceholder": "Buscar por nome, função ou categoria…",
     "catalog.clear": "Limpar busca",
@@ -131,6 +131,16 @@
     "apps.taskcore.tag7": "Matriz de Eisenhower",
     "apps.taskcore.tag8": "Cronograma Gantt",
     "apps.taskcore.tag9": "Pomodoro",
+    "apps.watchlog.desc": "Sala de projeção privada 100% offline-first para séries, filmes e anime com progresso por temporada/episódio e minuto exato, salto de filler, busca multifonte sem chaves de API e relatório anual.",
+    "apps.watchlog.tag1": "PWA",
+    "apps.watchlog.tag2": "Offline-First",
+    "apps.watchlog.tag3": "IndexedDB",
+    "apps.watchlog.tag4": "8 idiomas",
+    "apps.watchlog.tag5": "Séries e Anime",
+    "apps.watchlog.tag6": "Salto de filler",
+    "apps.watchlog.tag7": "Busca multifonte",
+    "apps.watchlog.tag8": "Contador Rewatch",
+    "apps.watchlog.tag9": "Relatório anual",
     "status.active": "Ativa",
     "card.independent": "PWA independente · funciona sem o portal",
     "card.inUse": "Em uso neste dispositivo",

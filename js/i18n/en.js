@@ -1,5 +1,5 @@
 /* Wolver-Fik Suite — English (en) UI strings.
- * Todas las claves están alineadas con js/i18n/en.js (142 claves).
+ * Todas las claves están alineadas con js/i18n/en.js (152 claves).
  */
 (function (global) {
   'use strict';
@@ -18,7 +18,7 @@
     "header.language": "Language",
     "hero.eyebrow": "THE COMMAND CENTER",
     "hero.title": "Your apps, one ecosystem.",
-    "hero.lead": "Eight offline-first, private and portable apps. No accounts, no servers: your data travels with you.",
+    "hero.lead": "Nine offline-first, private and portable apps. No accounts, no servers: your data travels with you.",
     "hero.explore": "Explore apps",
     "hero.github": "GitHub profile",
     "pillars.label": "Suite pillars",
@@ -32,7 +32,7 @@
     "pillars.portability.text": "Export and import your data whenever you want.",
     "catalog.eyebrow": "THE CATALOG",
     "catalog.title": "Choose your next tool",
-    "catalog.subtitle": "Eight apps built for real life. Open one, install it, and start right away.",
+    "catalog.subtitle": "Nine apps built for real life. Open one, install it, and start right away.",
     "catalog.searchLabel": "Search apps",
     "catalog.searchPlaceholder": "Search by name, feature or category…",
     "catalog.clear": "Clear search",
@@ -131,6 +131,16 @@
     "apps.taskcore.tag7": "Eisenhower Matrix",
     "apps.taskcore.tag8": "Gantt timeline",
     "apps.taskcore.tag9": "Pomodoro",
+    "apps.watchlog.desc": "Private 100% offline-first screening room for series, movies and anime with season/episode and exact minute progress, filler skip, multi-source search without API keys and annual report.",
+    "apps.watchlog.tag1": "PWA",
+    "apps.watchlog.tag2": "Offline-First",
+    "apps.watchlog.tag3": "IndexedDB",
+    "apps.watchlog.tag4": "8 Languages",
+    "apps.watchlog.tag5": "Series & Anime",
+    "apps.watchlog.tag6": "Filler Skip",
+    "apps.watchlog.tag7": "Multi-Source Search",
+    "apps.watchlog.tag8": "Rewatch Tracker",
+    "apps.watchlog.tag9": "Annual Report",
     "status.active": "Active",
     "card.independent": "Independent PWA · works without the portal",
     "card.inUse": "In use on this device",
